@@ -1,5 +1,5 @@
-** Backup your panel configuration before doing anything in the event you need to roll back or the HA intergrations stuffs your Challenger or DGP config up!**
-**You have been warned!**
+# Backup your panel configuration before doing anything in the event you need to roll back or the HA intergrations stuffs your Challenger or DGP config up!
+# You have been warned!
 
 <img width="710" height="141" alt="image" src="https://github.com/user-attachments/assets/bcb148d6-655e-493a-9a85-c4c176aaba4b" />
 <img width="934" height="611" alt="image" src="https://github.com/user-attachments/assets/27ab182c-8cec-4a76-8c0f-93646c3e454c" />
