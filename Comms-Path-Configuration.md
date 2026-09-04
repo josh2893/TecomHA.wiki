@@ -1,5 +1,10 @@
-# Backup your panel configuration before doing anything in the event you need to roll back or the HA intergrations stuffs your Challenger or DGP config up!
-# You have been warned!
+# Comms path configuration screenshots
+
+> **Important:** These screenshots are retained as a site example. For current
+> authentication, encryption, ports and event-filter guidance, use the
+> [Panel setup guide](Panel-Setup). Back up the panel configuration before
+> changing a Challenger or DGP configuration.
+
 <img width="688" height="147" alt="image" src="https://github.com/user-attachments/assets/5bde02af-fe4c-472d-b17c-0586557fc7e8" />
 
 **Home Assistant Integration Comms Path Config**
@@ -26,4 +31,3 @@
 **CT-Plus Panel Connection Screen**
 <img width="741" height="577" alt="image" src="https://github.com/user-attachments/assets/61d91fe4-b0cd-4ff8-9bb6-6e2f721b8ee0" />
 <img width="742" height="571" alt="image" src="https://github.com/user-attachments/assets/58ff1960-8b24-42b3-8d11-7688481f01ae" />
-
