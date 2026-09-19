@@ -8,6 +8,7 @@ Start with installation, then configure the panel connection and choose the enti
 | --- | --- |
 | [Installation](Installation) | HACS, manual installation, adding the integration and updating |
 | [Panel setup](Panel-Setup) | Dedicated communication path, network settings, authentication and encryption |
+| [CTPlus comms path walkthrough](https://github.com/josh2893/TecomHA/wiki/Comms-Path-Configuration) | Screenshot-by-screenshot path creation, filters, ports, authentication and encryption |
 | [Configuration](Configuration) | Object ranges, CTPlus name imports, polling, user name sync and advanced defaults |
 | [Entities](Entities) | Alarm areas, inputs, door locks and contacts, relays and access events |
 | [Dashboards and automations](Dashboards-and-Automations) | Companion tiles, contact and schedule indicators, and example automations |
